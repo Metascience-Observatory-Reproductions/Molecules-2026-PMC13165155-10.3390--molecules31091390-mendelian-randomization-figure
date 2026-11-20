@@ -1,0 +1,6 @@
+panel,line,x_start,y_start,x_end,y_end,slope,intercept
+b,IVW,-0.00000,-0.000000,0.40000,-0.042366,-0.105916,0.000000
+b,MR-Egger,-0.00000,0.001000,0.40000,-0.037129,-0.095324,0.001000
+b,Weighted median,-0.00000,-0.000000,0.40000,-0.044484,-0.111211,0.000000
+c,IVW estimate (vertical line),-0.02400,,-0.02400,,,
+d,IVW estimate (vertical line),-0.02400,,-0.02400,,,
