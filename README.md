@@ -1,5 +1,7 @@
 # Reproducing data in "Transcriptomic Profiling Combined with Machine Learning and Mendelian Randomization Identifies Diagnostic Biomarkers and Immune Infiltration Patterns in Diabetic Kidney Disease" with a random number generator
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Metascience-Observatory-Reproductions/Molecules-2026-PMC13165155-10.3390--molecules31091390-mendelian-randomization-figure/blob/main/walkthrough.ipynb) Step through the generation in Google Colab (`walkthrough.ipynb`).
+
 **Summary**
 
 - The plotted points of Figure 7b, 7c and 7d (a Mendelian randomization scatter plot, a leave-one-out plot and a funnel plot for SPP1, 12 SNP instruments) equal the output of NumPy's legacy generator, `np.random.seed(42)`: one continuous stream of 165 32-bit words. `python replay.py` reproduces 145 of 145 cells: dot positions, error bars, confidence intervals, the 12 SNP names of panel c and the slope of the red line of panel b.
@@ -182,6 +184,7 @@ cover the rest of the reproduction.
 | `make_overlays.py`, `overlays/` | overlay figures |
 | `requirements.txt` | Python packages |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
+| `walkthrough.ipynb` | Colab notebook: steps through the Finding program, then runs `replay.py` and shows `compare.csv` |
 
 ## Run
 
